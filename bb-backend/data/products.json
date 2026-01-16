@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "name": "Burger",
+    "price": 5.99,
+    "image": "https://avatars.mds.yandex.net/i?id=3ffd0bb61ff29617a133c3ebcdbeb2b98b3d067f-4900962-images-thumbs&n=13",
+    "category": "Main",
+    "description": "Delicious beef burger"
+  },
+  {
+    "id": "2",
+    "name": "Pizza",
+    "price": 8.99,
+    "image": "https://avatars.mds.yandex.net/i?id=022f9649b6356cc785bb4634cde170e214a8d5a6-5654477-images-thumbs&n=13",
+    "category": "pizzas",
+    "description": "Cheesy pizza"
+  },
+  {
+    "id": "3",
+    "name": "Fries",
+    "price": 2.99,
+    "image": "https://avatars.mds.yandex.net/i?id=e18c4f8d87c317a827a82b0c8f9e29804b85ef0e-9263927-images-thumbs&n=13",
+    "category": "sides",
+    "description": "Crispy fries"
+  },
+  {
+    "id": "4",
+    "name": "Coke",
+    "price": 1.99,
+    "image": "https://avatars.mds.yandex.net/i?id=c7fe44d065d6a2d9ebc599c7cdbf4f57291a8cc3-16919794-images-thumbs&n=13",
+    "category": "drinks",
+    "description": "Refreshing cola"
+  },
+  {
+    "id": "1768175530111",
+    "name": "Non burger ",
+    "price": 2,
+    "image": "https://avatars.mds.yandex.net/i?id=725695ed17d007261215ab5b48ddfdfc4b128d69-5234908-images-thumbs&n=13",
+    "description": "ajoyib tam ",
+    "category": "burgers"
+  },
+  {
+    "id": "1768175576991",
+    "name": "kofe",
+    "price": 1,
+    "image": "https://avatars.mds.yandex.net/i?id=40c7d1afc9cb2dc7b43aa901289603de571be59a-5243437-images-thumbs&n=13",
+    "description": "capuchino",
+    "category": "drinks"
+  },
+  {
+    "id": "1768175724607",
+    "name": "Danar",
+    "price": 3,
+    "image": "https://avatars.mds.yandex.net/get-altay/11203687/2a00000190c6bcbb8a73b531edbec037a660/XL",
+    "description": "mazzali",
+    "category": "burgers"
+  },
+  {
+    "id": "1768175781001",
+    "name": "Hodog",
+    "price": 2,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqcLzaRFL72LRawSrCYlzPNvnKHVjrkKKAtw&s",
+    "description": "mazzali",
+    "category": "sides"
+  },
+  {
+    "id": "1768175823455",
+    "name": "Lavash",
+    "price": 2.9,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRODSLUsaia8IGjITruoSep3PKcYj7VcIEI4w&s",
+    "description": "mazzali",
+    "category": "sides"
+  },
+  {
+    "id": "1768175895025",
+    "name": "Goshtli asarti",
+    "price": 5.4,
+    "image": "https://i.ytimg.com/vi/eH2UNPbSex8/sddefault.jpg",
+    "description": "mol goshtidan",
+    "category": "sides"
+  },
+  {
+    "id": "1768176987582",
+    "name": "fran burger",
+    "price": 2,
+    "image": "https://avatars.mds.yandex.net/i?id=1c9ee336d4d7bf92ed766384b6bf33ec7e23a46c-8210406-images-thumbs&n=13",
+    "description": "mazzili va toyimli",
+    "category": "burgers"
+  },
+  {
+    "id": "1768178216535",
+    "name": "kfs",
+    "price": 3,
+    "image": "https://avatars.mds.yandex.net/i?id=9cae6a0830f2043f4625e88d59eeafdb8dd41b3b-7016539-images-thumbs&n=13",
+    "description": "mazzali",
+    "category": "sides"
+  }
+]
